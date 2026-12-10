@@ -3541,15 +3541,15 @@ a {
     background-color: var(--primary-color);
     color: #fff;
 }
-/* --- Donate page (/donate/) --- */
-.donate-qr {
+/* --- Contribute page (/contribute/) --- */
+.contribute-qr {
     display: block;
     width: 240px;
     max-width: 100%;
     height: auto;
     margin: 1.5rem auto 0.75rem;
 }
-.donate-handle {
+.contribute-handle {
     margin-top: 1.5rem;
     margin-bottom: 0.5rem;
 }
