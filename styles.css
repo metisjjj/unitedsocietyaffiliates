@@ -3541,6 +3541,18 @@ a {
     background-color: var(--primary-color);
     color: #fff;
 }
+/* --- Donate page (/donate/) --- */
+.donate-qr {
+    display: block;
+    width: 240px;
+    max-width: 100%;
+    height: auto;
+    margin: 1.5rem auto 0.75rem;
+}
+.donate-handle {
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}
 @media (max-width: 768px) {
     .bc-signup-card {
         padding: 1.5rem 1.25rem 1.75rem;
