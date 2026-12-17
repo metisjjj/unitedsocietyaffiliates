@@ -25,7 +25,7 @@ python -m http.server 8000
 | `index.html` | Main landing page — navigation, hero, founder bio, services, contact form |
 | `neutral-ground.html` | Neutral Ground program page |
 | `pal-program.html` | P.A.L. (Publish A Life) program page |
-| `chess-wars.html` | Chess Wars library — graphic novel pages, trilogy, duel details/index, Chess Wars Academy, warriors gallery |
+| `chess-wars.html` | Chess Wars Program page (standalone program, not part of P.A.L.) — Chess Wars Academy, Program Materials, links to the ecosystem map and King's Gambit. The "civilizations" graphic novel content was removed during a redesign and archived in `images/archive/chess-wars/` |
 | `big-cuzin.html` | Big Cuzin' youth mentorship program page |
 | `state-of-the-streets-address.html` | State of the Streets Address (SOTSA) podcast page |
 | `styles.css` | Shared stylesheet for all active pages |
@@ -45,7 +45,7 @@ All active pages (`index.html`, `neutral-ground.html`, `pal-program.html`, `ches
 
 - **Neutral Ground**: Converting vacant Syracuse land into community green/wellness spaces
 - **P.A.L. (Publish A Life)**: Community publishing program for underserved voices
-- **Chess Wars**: An original graphic novel series and "Chess Wars Academy" curriculum, both P.A.L. Program originals; overview lives on `pal-program.html`, full content library on `chess-wars.html`
+- **Chess Wars Program**: Standalone program (its own top-level entry in the Programs menu, labelled "Chess Wars Program"), with the "Chess Wars Academy" youth workshop curriculum; everything lives on `chess-wars.html`. Being redesigned — new story content to come
 - **Big Cuzin'**: Youth mentorship program (also the organization's general-purpose mascot elsewhere on the site — Chess Wars Academy materials featuring Big Cuzin' are still prefixed `chess-wars-` since Chess Wars is the program context)
 - **State of the Streets Address (SOTSA)**: The organization's podcast
 - Founder image: `clifford-ryan-jr.png`, used on index.html

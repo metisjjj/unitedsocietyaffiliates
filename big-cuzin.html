@@ -120,7 +120,7 @@
                         <ul class="dropdown-menu">
                             <li><a href="neutral-ground.html" data-i18n="common.nav.programs.neutral-ground">Neutral Ground</a></li>
                             <li><a href="pal-program.html" data-i18n="common.nav.programs.pal">P.A.L. Program</a></li>
-                            <li class="dropdown-subitem"><a href="pal-program.html#chess-wars" data-i18n="common.nav.programs.chess-wars-series">Chess Wars Series</a></li>
+                            <li><a href="chess-wars.html" data-i18n="common.nav.programs.chess-wars">Chess Wars Program</a></li>
                             <li><a href="big-cuzin.html" data-i18n="common.nav.programs.big-cuzin">Big Cuzin'</a></li>
                             <li><a href="state-of-the-streets-address.html" data-i18n="common.nav.programs.sotsa">State of the Streets Address</a></li>
                         </ul>
@@ -155,7 +155,7 @@
                 <p class="hero-subtitle" data-i18n="bigcuzin.hero.subtitle">Real Men. Real Guidance. Real Impact.</p>
                 <p class="bc-tagline" data-i18n="bigcuzin.hero.tagline">Guiding Today. Empowering Tomorrow.</p>
                 <div class="hero-buttons">
-                    <a href="#signup" class="btn btn-primary" data-i18n="bigcuzin.signup.heading">Sign Up for Big Cuzin'</a>
+                    <a href="#signup" class="btn btn-primary" data-i18n="bigcuzin.signup.hero-button">Sign Up for Big Cuzin'</a>
                     <a href="big-cuzin-merch.html" class="btn btn-shop" data-i18n="common.shop-cta">Shop Cuzin' Merch</a>
                 </div>
                 <div class="bc-memorial">
@@ -174,15 +174,24 @@
     <section id="signup" class="bc-signup-section">
         <div class="container">
             <div class="bc-signup-card">
-                <h2 data-i18n="bigcuzin.signup.heading">Sign Up for Big Cuzin'</h2>
-                <p class="bc-signup-intro" data-i18n="bigcuzin.signup.intro">Be a part of something greater! A parent or guardian should complete this form for each participant. All fields are required.</p>
+                <h2 data-i18n="bigcuzin.signup.heading">Sign Up for Big Cuzin' &amp; Chess Wars</h2>
+                <p class="bc-signup-intro" data-i18n="bigcuzin.signup.intro">Be a part of something greater! A parent or guardian should complete this form for each participant. Choose Big Cuzin', Chess Wars, or both. All fields are required.</p>
 
                 <form class="contact-form bc-signup-form" id="youthSignupForm" action="https://formspree.io/f/mdegppjn" method="POST">
-                    <input type="hidden" name="_subject" value="New Big Cuzin' Youth Sign-Up">
+                    <input type="hidden" name="_subject" value="New Big Cuzin' / Chess Wars Youth Sign-Up">
                     <input type="hidden" name="_next" value="https://unitedsocietyaffiliates.org/big-cuzin-signup-thanks.html">
 
                     <!-- Honeypot anti-spam field: hidden from real users via CSS; Formspree discards submissions that fill it. -->
                     <input type="text" name="_gotcha" class="bc-form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                    <fieldset class="bc-program-choice" id="signupPrograms">
+                        <legend data-i18n="bigcuzin.signup.label.programs">Select Program(s)</legend>
+                        <div class="bc-checkbox-group bc-checkbox-group-stacked">
+                            <label class="bc-checkbox-option"><input type="checkbox" name="programs" value="Big Cuzin' Program"> <span data-i18n="bigcuzin.signup.program.big-cuzin">Big Cuzin' Program</span></label>
+                            <label class="bc-checkbox-option"><input type="checkbox" name="programs" value="Chess Wars Program"> <span data-i18n="bigcuzin.signup.program.chess-wars">Chess Wars Program</span></label>
+                        </div>
+                        <p class="bc-signup-error" id="signupProgramsError" role="alert" hidden data-i18n="bigcuzin.signup.programs-error">Please select at least one program.</p>
+                    </fieldset>
 
                     <div class="form-group">
                         <label for="signup-participant-name" data-i18n="bigcuzin.signup.label.participant-name">Participant Name</label>
@@ -203,7 +212,7 @@
                     <div class="form-group">
                         <label for="signup-initials" data-i18n="bigcuzin.signup.label.initials">Parent / Guardian Initials</label>
                         <input type="text" id="signup-initials" name="parent_guardian_initials" class="bc-initials-input" required maxlength="6" autocomplete="off" pattern="(?=.*[A-Za-z])[A-Za-z.]{1,6}" title="Please enter your initials (letters only, up to 6 characters).">
-                        <p class="bc-form-note bc-initials-note" data-i18n="bigcuzin.signup.initials-note">By entering my initials, I confirm that I am this participant's parent or legal guardian and that I approve of their involvement in the Big Cuzin' program.</p>
+                        <p class="bc-form-note bc-initials-note" data-i18n="bigcuzin.signup.initials-note">By entering my initials, I confirm that I am this participant's parent or legal guardian and that I approve of their involvement in the Big Cuzin' and/or Chess Wars program(s) selected above.</p>
                     </div>
 
                     <p class="bc-signup-error" id="youthSignupError" role="alert" hidden data-i18n="bigcuzin.signup.error">Sorry, something went wrong and your sign-up was not sent. Please try again, or call 315-317-1018.</p>
@@ -318,6 +327,48 @@
                                 <img src="images/chess-wars-academy-big-cuzin-workbook-cover.png" alt="Big Cuzin' Program Workbook cover — 125 impact statements for youth development" class="bc-material-thumb">
                             </a>
                             <p class="bc-material-caption" data-i18n="bigcuzin.materials.workbook">Big Cuzin' Program Workbook</p>
+                        </div>
+                        <div class="bc-material-item">
+                            <a href="images/big-cuzin-cover-faciliator-manual.png" target="_blank" rel="noopener">
+                                <img src="images/big-cuzin-cover-faciliator-manual.png" alt="Big Cuzin' Facilitator Manual cover: program implementation, session guides, activities, assessments, outcomes" class="bc-material-thumb bc-material-thumb--cover">
+                            </a>
+                            <p class="bc-material-caption" data-i18n="bigcuzin.materials.facilitator">Big Cuzin' Facilitator Manual</p>
+                        </div>
+                        <div class="bc-material-item">
+                            <a href="files/BIG_CUZIN_The_Blueprint_Institutional_Graphic_Novel.pdf" target="_blank" rel="noopener">
+                                <img src="images/big-cuzin-cover-the-blueprint.png" alt="Big Cuzin': The Blueprint, Institutional Graphic Novel Series cover. Click to download the PDF." class="bc-material-thumb bc-material-thumb--cover">
+                            </a>
+                            <p class="bc-material-caption" data-i18n="bigcuzin.materials.blueprint">The Blueprint (PDF)</p>
+                        </div>
+                        <div class="bc-material-item">
+                            <a href="files/BIG_CUZIN_Book1_The_Syracuse_Tour.pdf" target="_blank" rel="noopener">
+                                <img src="images/big-cuzin-cover-vol1.png" alt="Big Cuzin' Book 1: The Syracuse Tour cover, Chapters 1-12: A Legacy in Motion. Click to download the PDF." class="bc-material-thumb bc-material-thumb--cover">
+                            </a>
+                            <p class="bc-material-caption" data-i18n="bigcuzin.materials.vol1">Book 1: The Syracuse Tour (PDF)</p>
+                        </div>
+                        <div class="bc-material-item">
+                            <a href="images/big-cuzin-cover-vol2.png" target="_blank" rel="noopener">
+                                <img src="images/big-cuzin-cover-vol2.png" alt="Big Cuzin' Vol. 2: The Mission Continues cover" class="bc-material-thumb bc-material-thumb--cover">
+                            </a>
+                            <p class="bc-material-caption" data-i18n="bigcuzin.materials.vol2">Vol. 2: The Mission Continues</p>
+                        </div>
+                        <div class="bc-material-item">
+                            <a href="images/big-cuzin-cover-vol3.png" target="_blank" rel="noopener">
+                                <img src="images/big-cuzin-cover-vol3.png" alt="Big Cuzin' Vol. 3: The Network cover" class="bc-material-thumb bc-material-thumb--cover">
+                            </a>
+                            <p class="bc-material-caption" data-i18n="bigcuzin.materials.vol3">Vol. 3: The Network</p>
+                        </div>
+                        <div class="bc-material-item">
+                            <a href="images/big-cuzin-cover-the-beginning.png" target="_blank" rel="noopener">
+                                <img src="images/big-cuzin-cover-the-beginning.png" alt="Big Cuzin': The Beginning, Volume 1 cover: If I were here... the things I would be doing" class="bc-material-thumb bc-material-thumb--cover">
+                            </a>
+                            <p class="bc-material-caption" data-i18n="bigcuzin.materials.beginning">The Beginning: Volume 1</p>
+                        </div>
+                        <div class="bc-material-item">
+                            <a href="images/big-cuzin-first-page-the-beginning.png" target="_blank" rel="noopener">
+                                <img src="images/big-cuzin-first-page-the-beginning.png" alt="Big Cuzin': The Beginning, A Vision Takes Root, first page of the graphic novel" class="bc-material-thumb bc-material-thumb--cover">
+                            </a>
+                            <p class="bc-material-caption" data-i18n="bigcuzin.materials.beginning-first-page">The Beginning: First Page</p>
                         </div>
                     </div>
                 </div>
@@ -773,7 +824,7 @@
                         <li><a href="index.html#services" data-i18n="common.nav.services">Services</a></li>
                         <li><a href="neutral-ground.html" data-i18n="common.nav.programs.neutral-ground">Neutral Ground</a></li>
                         <li><a href="pal-program.html" data-i18n="common.nav.programs.pal">P.A.L. Program</a></li>
-                        <li><a href="chess-wars.html" data-i18n="common.nav.programs.chess-wars">Chess Wars</a></li>
+                        <li><a href="chess-wars.html" data-i18n="common.nav.programs.chess-wars">Chess Wars Program</a></li>
                         <li><a href="big-cuzin.html" data-i18n="common.nav.programs.big-cuzin">Big Cuzin'</a></li>
                         <li><a href="state-of-the-streets-address.html" data-i18n="common.nav.programs.sotsa">State of the Streets Address</a></li>
                         <li><a href="index.html#get-involved" data-i18n="common.nav.get-involved">Get Involved</a></li>
@@ -803,9 +854,20 @@
             if (!form || !window.fetch) return;
             var errorBox = document.getElementById('youthSignupError');
             var button = form.querySelector('button[type="submit"]');
+            var programBoxes = Array.prototype.slice.call(form.querySelectorAll('input[name="programs"]'));
+            var programsError = document.getElementById('signupProgramsError');
+            programBoxes.forEach(function (box) {
+                box.addEventListener('change', function () { programsError.hidden = true; });
+            });
             form.addEventListener('submit', function (e) {
                 e.preventDefault();
                 errorBox.hidden = true;
+                // Require at least one program (Big Cuzin' and/or Chess Wars).
+                if (!programBoxes.some(function (box) { return box.checked; })) {
+                    programsError.hidden = false;
+                    programBoxes[0].focus();
+                    return;
+                }
                 button.disabled = true;
                 var originalLabel = button.textContent;
                 button.textContent = 'Sending...';
