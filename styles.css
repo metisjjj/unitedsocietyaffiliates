@@ -1751,6 +1751,11 @@ a {
     opacity: 0.9;
 }
 
+/* Hero band with only the title block (no right-hand panel) */
+.program-hero-band--solo .hero-band-left {
+    flex: 1 1 auto;
+}
+
 .hero-band-divider {
     width: 1px;
     align-self: stretch;
